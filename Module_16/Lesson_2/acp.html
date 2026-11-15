@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Image Slideshow</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f2f2f2;
+      }
+
+      h1 {
+        color: #333;
+      }
+
+      .slideImages {
+        width: 80%;
+        height: 500px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <h1>Beautiful Places Around the World</h1>
+
+    <!-- Image Slideshow -->
+    <section>
+      <img class="slideImages" src="https://picsum.photos/id/1015/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1018/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1019/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1020/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1021/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1036/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1043/800/500">
+      <img class="slideImages" src="https://picsum.photos/id/1050/800/500">
+    </section>
+
+    <script>
+      // Automatically change image every 3 seconds
+
+      var slideNumber = 0;
+
+      showSlides();
+
+      function showSlides() {
+
+        var i;
+        var slides = document.getElementsByClassName("slideImages");
+
+        for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+
+        slideNumber++;
+
+        if (slideNumber > slides.length) {
+          slideNumber = 1;
+        }
+
+        slides[slideNumber - 1].style.display = "block";
+
+        setTimeout(showSlides, 3000);
+      }
+    </script>
+
+  </body>
+</html>

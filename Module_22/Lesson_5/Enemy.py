@@ -1,8 +1,6 @@
 import pygame
 import random
 from constants import SCREEN_HEIGHT, SCREEN_WIDTH, ENEMY_START_Y_MAX, ENEMY_START_Y_MIN, ENEMY_SPEED_X, ENEMY_SPEED_Y
-pygame.init()
-
 
 class Enemy(pygame.sprite.Sprite):
     def __init__(self, enemyImg):

@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Contact </title>
+
+    <style>
+      body, html {
+        margin: 0;
+        color: #666;
+        background-color: #b6f8ef;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Navigation Bar */
+      .topnav {
+        overflow: hidden;
+        background-color: #333;
+      }
+
+      .topnav a {
+        display: inline-block;
+        color: #1affa3;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      .topnav a:hover {
+        background-color: #111;
+      }
+
+      .topnav a.active {
+        background-color: #ffe066;
+        color: #000;
+      }
+
+      /* Background Images */
+      .ping1, .ping2, .ping3 {
+        position: relative;
+        opacity: 0.9;
+        background-repeat: no-repeat;
+      }
+
+      /* Sections */
+      .section {
+        text-align: center;
+        padding: 50px 80px;
+      }
+
+      .section-light {
+        background-color: #f4f4f4;
+        color: #666;
+      }
+
+      .section-dark {
+        background-color: #282e34;
+        color: #ddd;
+      }
+
+      /* Contact Form */
+      h1, h2 {
+        text-align: center;
+      }
+
+      fieldset {
+        width: 50%;
+        margin: 30px auto;
+        padding: 25px;
+        background-color: white;
+        border: 2px solid #333;
+      }
+
+      legend {
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      input[type="text"], textarea {
+        width: 95%;
+        padding: 10px;
+        margin: 8px 0 15px;
+      }
+
+      textarea {
+        height: 100px;
+      }
+
+      input[type="submit"] {
+        background-color: #333;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #ffe066;
+        color: black;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- Navigation Bar -->
+    <div class="topnav">
+      <a href="#home">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Gallery</a>
+      <a href="#">Services</a>
+      <a href="#">Offer</a>
+      <a class="active" href="contact us.html">Contact Us</a>
+    </div>
+
+    <!-- Contact Information -->
+    <section class="section section-dark">
+      <h1>Contact Us</h1>
+      <h2>drsaaranshbansali@gmail.com</h2>
+    </section>
+
+    <!-- Contact Form -->
+    <form>
+      <fieldset>
+        <legend>Contact Us</legend>
+
+        <label>Name:</label><br>
+        <input type="text" name="name"><br>
+
+        <label>Enter your age:</label><br>
+        <input type="text" name="age"><br>
+
+        <label>Enter your email:</label><br>
+        <input type="text" name="email"><br>
+
+        <label>Message:</label><br>
+        <textarea name="message"></textarea><br>
+
+        <input type="submit" value="Submit">
+      </fieldset>
+    </form>
+
+  </body>
+</html>

@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Website</title>
+
+    <style>
+      body, html {
+        height: 100%;
+        margin: 0;
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 400;
+        line-height: 1.8em;
+        color: #666;
+        background-color: #b6f8ef;
+      }
+
+      /* Welcome Heading */
+      .welcome-text {
+        display: block;
+        text-align: center;
+        padding: 15px;
+      }
+
+      /* Content Sections */
+      .content-section {
+        text-align: center;
+        padding: 50px 80px;
+      }
+
+      .dark-section {
+        background-color: #282e34;
+        color: #ddd;
+      }
+
+      .light-section {
+        background-color: #f4f4f4;
+        color: #555;
+      }
+
+      /* Background Images */
+      .background-image, .background-image-two {
+        position: relative;
+        opacity: 0.70;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 400px;
+      }
+
+      .background-image {
+        background-image: url('https://picsum.photos/id/1015/1200/600');
+      }
+
+      .background-image-two {
+        background-image: url('https://picsum.photos/id/1018/1200/600');
+      }
+
+      /* Image Text */
+      .image-caption {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        text-align: center;
+        color: #000;
+        font-size: 27px;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+      }
+
+      .border {
+        background-color: #111;
+        color: #fff;
+        padding: 20px;
+      }
+
+      .border.trans {
+        background-color: transparent;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- Welcome Heading -->
+    <span class="welcome-text" style="font-size: 40px;">
+      <center>Welcome to Our Website</center>
+    </span>
+
+    <br>
+
+    <!-- First Section -->
+    <section class="content-section dark-section">
+      <h2>About Web Development</h2>
+
+      <p>
+        Web development involves creating and maintaining websites
+        for the Internet (World Wide Web) or private networks (intranets).
+        It includes designing web pages and making them interactive.
+      </p>
+    </section>
+
+    <!-- First Background Image -->
+    <div class="background-image">
+      <div class="image-caption">
+        <span class="border trans">Explore the Beauty of Nature</span>
+      </div>
+    </div>
+
+    <!-- Second Section -->
+    <section class="content-section light-section">
+      <h2>Our Services</h2>
+
+      <p>
+        We provide different web development services, including
+        website designing, front-end development, back-end development,
+        and creating responsive websites. Our goal is to build
+        attractive and user-friendly websites.
+      </p>
+    </section>
+
+    <!-- Second Background Image -->
+    <div class="background-image-two">
+      <div class="image-caption">
+        <span class="border trans">Discover Something New</span>
+      </div>
+    </div>
+
+  </body>
+</html>

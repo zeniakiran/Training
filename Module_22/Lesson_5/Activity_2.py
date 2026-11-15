@@ -4,7 +4,7 @@ import constants
 from Enemy import Enemy
 
 img_width, img_height = 50, 50
-black_color = (255, 255, 255)
+black_color = (0, 0, 0)
 
 # Initialize Pygame
 pygame.init()
@@ -18,8 +18,8 @@ background = pygame.transform.scale(pygame.image.load("background.jpg"),
 
 # Caption and Icon
 pygame.display.set_caption("Space Invader")
-#icon = pygame.image.load('ufo.png')
-#pygame.display.set_icon(icon)
+icon = pygame.image.load('ufo.png')
+pygame.display.set_icon(icon)
 
 # player image
 # enemy image
