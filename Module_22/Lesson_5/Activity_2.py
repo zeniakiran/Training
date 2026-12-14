@@ -145,6 +145,6 @@ while running:
     player(playerX, playerY)
     show_score(textX, textY)
     pygame.display.flip()
-    clock.tick(40)
+    clock.tick(60)
 
 
